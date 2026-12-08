@@ -1,0 +1,30 @@
+{
+  "slug": "mercado-pago-cashflow-mdr-split-auditor",
+  "name": "Mercado Pago Cashflow & MDR Split Auditor",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Brazilian Multi-Vendor & ERP Reconciliation",
+  "pitch_summary": "Automatically reconciles Mercado Pago API v1 settlement reports against marketplace split payouts, factoring in D+0, D+14, and D+30 liberation rates, PIX MDR (0.99%), and credit card MDR tier variances to eliminate invisible cashflow leakage.",
+  "price_display": "R$ 149,00/mês",
+  "actions": [
+    "ingest_mp_settlement_report",
+    "calculate_effective_mdr_split",
+    "reconcile_payout_ledger"
+  ],
+  "sample_payload": {
+    "merchant_id": "MP-BR-99823410",
+    "payment_id": "10493829102",
+    "payment_method_id": "pix",
+    "liberation_schedule": "D+0",
+    "transaction_amount": 1250.0,
+    "mercadopago_fee": 12.38,
+    "net_received_amount": 1237.62,
+    "marketplace_split_rate": 0.05,
+    "audit_status": "PENDING"
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/14AbJ36818Ge8OgeMz9N51s"
+}
